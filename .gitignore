@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Downloaded data and outputs
+kalshi/
+data/
+*.parquet
+*.csv
+manifest.json
+slice.json
+
+# OS
+.DS_Store

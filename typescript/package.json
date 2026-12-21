@@ -1,0 +1,19 @@
+{
+  "name": "kalshi-historical-depth-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript example: read a point-in-time Kalshi L2 order book from Bravado historical depth",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "book": "node point_in_time_book.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "license": "MIT"
+}
