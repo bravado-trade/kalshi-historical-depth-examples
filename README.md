@@ -46,7 +46,7 @@ Use the venue's own API when you only need the current book or live prices for a
 ## Quickstart (Python)
 
 ```bash
-git clone https://github.com/bravadotrade/kalshi-historical-depth-examples
+git clone https://github.com/bravado-trade/kalshi-historical-depth-examples
 cd kalshi-historical-depth-examples/python
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
